@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: juix
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
